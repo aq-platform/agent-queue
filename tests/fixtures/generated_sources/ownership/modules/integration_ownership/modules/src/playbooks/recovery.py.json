@@ -1,5 +1,0 @@
-{
-  "generic_dependencies": {
-    "src/playbooks/recovery.py::RestartReconciler": "Generic dependency; integration-specific definitions in this file are charged independently."
-  }
-}

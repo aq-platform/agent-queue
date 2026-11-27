@@ -1,5 +1,0 @@
-{
-  "generic_dependencies": {
-    "src/database/queries/profile_queries.py::ProfileQueryMixin": "Generic dependency; integration-specific definitions in this file are charged independently."
-  }
-}

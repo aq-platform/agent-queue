@@ -1,4 +1,0 @@
-packages:
-  - ../../dashboard
-  - ../../packages/aq-ts-client
-onlyBuiltDependencies: []

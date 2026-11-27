@@ -1,5 +1,0 @@
-{
-  "generic_dependencies": {
-    "src/sessions.py::default_session_registry": "Generic dependency; integration-specific definitions in this file are charged independently."
-  }
-}

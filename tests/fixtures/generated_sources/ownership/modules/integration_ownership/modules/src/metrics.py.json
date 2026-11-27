@@ -1,5 +1,0 @@
-{
-  "generic_dependencies": {
-    "src/metrics.py::MetricsSampler": "Generic dependency; integration-specific definitions in this file are charged independently."
-  }
-}

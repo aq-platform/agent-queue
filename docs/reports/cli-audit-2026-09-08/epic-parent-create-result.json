@@ -1,5 +1,0 @@
-{
-  "exit": 1,
-  "stdout": "Error: Command 'create_task' failed: repository branch 'aq/keen-grove' does not \nexist\n",
-  "stderr": ""
-}

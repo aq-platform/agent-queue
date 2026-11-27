@@ -1,5 +1,0 @@
-{
-  "generic_dependencies": {
-    "src/commands/notes_commands.py::NotesCommandsMixin": "Generic dependency; integration-specific definitions in this file are charged independently."
-  }
-}

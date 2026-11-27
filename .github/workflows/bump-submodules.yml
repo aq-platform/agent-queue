@@ -1,0 +1,38 @@
+name: bump-submodules
+
+# Records each component repository's current main head in the submodule pins.
+on:
+  schedule:
+    - cron: "17 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: bump-submodules
+  cancel-in-progress: false
+
+jobs:
+  bump:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Point each submodule at its main head
+        run: |
+          set -eu
+          for path in $(git config -f .gitmodules --get-regexp '\.path$' | awk '{print $2}'); do
+            url=$(git config -f .gitmodules "submodule.$path.url")
+            head=$(git ls-remote "$url" refs/heads/main | cut -f1)
+            test -n "$head"
+            git update-index --cacheinfo "160000,$head,$path"
+          done
+          if git diff --cached --quiet; then
+            echo "pins already current"
+            exit 0
+          fi
+          git diff --cached --submodule=short
+          git -c user.name="github-actions[bot]" \
+              -c user.email="41898283+github-actions[bot]@users.noreply.github.com" \
+              commit -m "Bump submodules to each component's main"
+          git push

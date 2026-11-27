@@ -1,5 +1,0 @@
-{
-  "generic_dependencies": {
-    "src/commands/collaboration_commands.py::CollaborationCommandsMixin": "Generic dependency; integration-specific definitions in this file are charged independently."
-  }
-}

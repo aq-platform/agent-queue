@@ -1,5 +1,0 @@
-{
-  "generic_dependencies": {
-    "src/commands/digest_commands.py::DigestCommandsMixin": "Generic dependency; integration-specific definitions in this file are charged independently."
-  }
-}

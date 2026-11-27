@@ -1,0 +1,24 @@
+[submodule "aq-server"]
+	path = aq-server
+	url = https://github.com/aq-platform/aq-server.git
+	branch = main
+[submodule "aq-worker"]
+	path = aq-worker
+	url = https://github.com/aq-platform/aq-worker.git
+	branch = main
+[submodule "aq-git"]
+	path = aq-git
+	url = https://github.com/aq-platform/aq-git.git
+	branch = main
+[submodule "aq-playbooks"]
+	path = aq-playbooks
+	url = https://github.com/aq-platform/aq-playbooks.git
+	branch = main
+[submodule "aq-graph"]
+	path = aq-graph
+	url = https://github.com/aq-platform/aq-graph.git
+	branch = main
+[submodule "aq-dashboard"]
+	path = aq-dashboard
+	url = https://github.com/aq-platform/aq-dashboard.git
+	branch = main

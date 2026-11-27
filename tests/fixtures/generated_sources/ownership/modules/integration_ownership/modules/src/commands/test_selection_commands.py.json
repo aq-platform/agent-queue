@@ -1,5 +1,0 @@
-{
-  "generic_dependencies": {
-    "src/commands/test_selection_commands.py::TestSelectionCommandsMixin": "Generic dependency; integration-specific definitions in this file are charged independently."
-  }
-}

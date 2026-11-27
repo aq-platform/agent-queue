@@ -1,5 +1,0 @@
-{
-  "generic_dependencies": {
-    "src/database/integrity.py::integrity_violation": "Generic dependency; integration-specific definitions in this file are charged independently."
-  }
-}

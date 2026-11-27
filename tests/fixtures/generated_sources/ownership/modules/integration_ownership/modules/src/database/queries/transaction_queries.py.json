@@ -1,5 +1,0 @@
-{
-  "generic_dependencies": {
-    "src/database/queries/transaction_queries.py::TransactionQueryMixin": "Generic dependency; integration-specific definitions in this file are charged independently."
-  }
-}

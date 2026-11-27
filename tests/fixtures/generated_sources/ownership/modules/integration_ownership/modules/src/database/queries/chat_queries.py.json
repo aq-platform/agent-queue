@@ -1,5 +1,0 @@
-{
-  "generic_dependencies": {
-    "src/database/queries/chat_queries.py::ChatQueryMixin": "Generic dependency; integration-specific definitions in this file are charged independently."
-  }
-}

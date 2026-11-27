@@ -1,7 +1,0 @@
-[
-  {
-    "rule": "no_acceptance",
-    "node": "a",
-    "severity": "warning"
-  }
-]

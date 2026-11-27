@@ -1,5 +1,0 @@
-{
-  "generic_dependencies": {
-    "src/commands/knowledge_commands.py::KnowledgeCommandsMixin": "Generic dependency; integration-specific definitions in this file are charged independently."
-  }
-}

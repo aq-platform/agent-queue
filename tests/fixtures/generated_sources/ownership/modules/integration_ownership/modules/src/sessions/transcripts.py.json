@@ -1,5 +1,0 @@
-{
-  "generic_dependencies": {
-    "src/sessions/transcripts.py::resolve_reader": "Generic dependency; integration-specific definitions in this file are charged independently."
-  }
-}

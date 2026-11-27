@@ -1,5 +1,0 @@
-{
-  "generic_dependencies": {
-    "src/commands/report_commands.py::ReportCommandsMixin": "Generic dependency; integration-specific definitions in this file are charged independently."
-  }
-}

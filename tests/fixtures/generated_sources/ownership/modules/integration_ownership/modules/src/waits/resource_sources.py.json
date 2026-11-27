@@ -1,5 +1,0 @@
-{
-  "generic_dependencies": {
-    "src/waits/resource_sources.py::resource_invalidation": "Generic scheduling, telemetry or wait helper; integration-specific callers remain independently charged."
-  }
-}

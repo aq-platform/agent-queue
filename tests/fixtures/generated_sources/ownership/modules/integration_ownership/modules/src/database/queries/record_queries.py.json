@@ -1,5 +1,0 @@
-{
-  "generic_dependencies": {
-    "src/database/queries/record_queries.py::RecordQueryMixin": "Generic dependency; integration-specific definitions in this file are charged independently."
-  }
-}
